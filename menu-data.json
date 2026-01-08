@@ -1,0 +1,92 @@
+{
+  "restaurant": "Sanguchito",
+  "lastUpdated": "2026-01-08",
+  "categories": [
+    {
+      "name": "ENTREPANES",
+      "subtitle": "CON PAN DE FOCACCIA / CIABATTA",
+      "items": [
+        {
+          "name": "El Mediterráneo",
+          "description": "jamón crudo, rúcula, tomates asados, escamas parmesano",
+          "price": 13500
+        },
+        {
+          "name": "La Huerta Italiana",
+          "description": "bocconcinos, tomates frescos, tomates confitados, albahaca, tapenade",
+          "price": 12000
+        },
+        {
+          "name": "El Nostálgico",
+          "description": "mortadela, stracciateIla, berenjenas escabechadas, pesto",
+          "price": 12500
+        },
+        {
+          "name": "La Porchetta Real",
+          "description": "fiambre porchetta cortado en fetas gruesas, queso fundido",
+          "price": 12000
+        },
+        {
+          "name": "Fundido Total",
+          "description": "pastrón, pepinillos, queso fundido",
+          "price": 12000
+        },
+        {
+          "name": "La Remolacha Enamorada",
+          "description": "remolachas asadas, provoleta ahumada, alcaparras, crema eneldo",
+          "price": 12000
+        },
+        {
+          "name": "El Verde Gourmet",
+          "description": "portobelos y palta a la plancha, verdes, tomates, zucchinis, dukkah",
+          "price": 12000
+        },
+        {
+          "name": "El Jardín Fundido",
+          "description": "vegetales asados, espinacas frescas, provoleta",
+          "price": 12000
+        },
+        {
+          "name": "El Clásico Completo",
+          "description": "lomito o pechuga a la plancha, jamón, queso, tomate, lechuga, huevo frito",
+          "price": 13800
+        },
+        {
+          "name": "El Ahumado de San Miguel",
+          "description": "lomito de cerdo ahumado, tomate, cheddar",
+          "price": 10500
+        },
+        {
+          "name": "Todo Terreno",
+          "description": "milanesa, jamon, queso, lechuga, tomate",
+          "price": 13500
+        }
+      ]
+    },
+    {
+      "name": "BURRITOS",
+      "items": [
+        {
+          "name": "El Tex-Miguelina",
+          "description": "cochinita pibil cocinada lentamente, acompañada con cheddar cremoso y un toque de salsa BBQ ahumada",
+          "price": 11500
+        },
+        {
+          "name": "El Verde Zen",
+          "description": "tofu dorado con hongos salteados, tomates y cebollas asadas, más frescas hojas de espinaca",
+          "price": 11500
+        },
+        {
+          "name": "El Medio Oriente Criollo",
+          "description": "croquetas de garbanzo bien especiadas con repollo encurtido, mix de hojas verdes y suaves bocconcinos",
+          "price": 11500
+        },
+        {
+          "name": "El Mestizo Picante",
+          "description": "jugoso lomito al wok con cebollas y morrones, palta cremosa, tomate fresco y un toque de cilantro",
+          "price": 11500
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanguchito - Menú Digital</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="menu-title">MENÚ</h1>
+                <div class="logo">
+                    <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Círculo exterior -->
+                        <circle cx="60" cy="60" r="57" stroke="currentColor" stroke-width="2.5"/>
+                        
+                        <!-- Rayos de sol -->
+                        <g class="sun-rays">
+                            <line x1="60" y1="8" x2="60" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="85" y1="17" x2="80" y2="25" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="102" y1="35" x2="95" y2="40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="35" y1="17" x2="40" y2="25" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="18" y1="35" x2="25" y2="40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </g>
+                        
+                        <!-- Cabeza -->
+                        <circle cx="60" cy="35" r="12" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="57" cy="33" r="1.5" fill="currentColor"/>
+                        <circle cx="63" cy="33" r="1.5" fill="currentColor"/>
+                        <path d="M 55 38 Q 60 40 65 38" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+                        
+                        <!-- Cuerpo -->
+                        <path d="M 60 47 L 60 75" stroke="currentColor" stroke-width="2"/>
+                        <path d="M 50 50 L 60 47 L 70 50" stroke="currentColor" stroke-width="2" fill="none"/>
+                        
+                        <!-- Brazo izquierdo sosteniendo sandwich -->
+                        <path d="M 50 50 L 38 58" stroke="currentColor" stroke-width="2"/>
+                        
+                        <!-- Sandwich -->
+                        <g class="sandwich">
+                            <!-- Pan superior -->
+                            <ellipse cx="32" cy="56" rx="10" ry="4" fill="currentColor" opacity="0.2"/>
+                            <path d="M 22 56 Q 22 54 32 54 Q 42 54 42 56" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <!-- Relleno -->
+                            <rect x="24" y="56" width="16" height="3" fill="currentColor" opacity="0.3"/>
+                            <rect x="24" y="59" width="16" height="3" fill="currentColor" opacity="0.2"/>
+                            <!-- Pan inferior -->
+                            <path d="M 22 62 Q 22 64 32 64 Q 42 64 42 62" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </g>
+                        
+                        <!-- Brazo derecho con utensilio -->
+                        <path d="M 70 50 L 82 56" stroke="currentColor" stroke-width="2"/>
+                        <line x1="82" y1="56" x2="82" y2="68" stroke="currentColor" stroke-width="2"/>
+                        <circle cx="82" cy="52" r="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+                        
+                        <!-- Piernas -->
+                        <path d="M 60 75 L 52 95" stroke="currentColor" stroke-width="2"/>
+                        <path d="M 60 75 L 68 95" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+            </div>
+        </header>
+
+        <main class="menu-content" id="menuContent">
+            <!-- El menú se carga dinámicamente aquí -->
+        </main>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-hours">
+                    <p class="footer-label">Horarios</p>
+                    <p class="footer-text">Lunes a Domingo de 11:00 a 23:00</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/sanguccito_sm/" target="_blank" rel="noopener noreferrer" class="instagram-link">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="18" cy="6" r="1.5" fill="currentColor"/>
+                        </svg>
+                        <span>@sanguccito_sm</span>
+                    </a>
+                </div>
+            </div>
+            <p class="footer-copyright">© 2026 Sanguchito. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
